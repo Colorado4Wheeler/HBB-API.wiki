@@ -10,6 +10,8 @@ Once you integrate this API, Homebridge Buddy will do the rest.  As soon as you 
 
 The primary reason for making sure Homebridge Buddy does the majority of the work is so that as this API matures there is little need for you to change your plugin code to be compatible.  The changes can be implemented in Homebridge Buddy's code instead.
 
+**API support is available in Homebridge Buddy 1.0.7 or newer.**
+
 ## Integrating The HBB API Into Your Plugin
 
 There is one file to copy, a few lines to add to your Devices.xml for the device(s) to integrate and a few lines to add to your plugin, that's it.
@@ -60,6 +62,10 @@ This is a minor modification needed for `Devices.xml` so that the ability to lin
 
 	<Field type="separator" id="sep_hbbConnector" visibleBindingId="hbbIntegrated" visibleBindingValue="true" alwaysUseInDialogHeightCalc="true"/>
 	<!-- End Homebridge Buddy Integration Block -->
+
+Once integrated your device will appear similar to the following sample device, note that if the box is unchecked then you will not see the fields nor the separator.
+
+![](https://github.com/Colorado4Wheeler/HBB-API/blob/master/images/example1.png)
 
 ### Functions To Add To Your `plugin.py`
 
